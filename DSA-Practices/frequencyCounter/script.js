@@ -115,3 +115,58 @@ const newFreq2 = [1, 2, 3, 4];
 
 console.log("This is newFreq value:", hasDuplicate(newFreq));
 console.log("This is newFreq2 value:", hasDuplicate(newFreq2));
+
+
+function getDuplicates(arr){
+    let freq = {};
+    let duplicates = [];
+    for(let i = 0; i < arr.length; i++){
+        let num = arr[i];
+
+        if(freq[num]) {
+            freq[num] = freq[num] + 1;
+
+            if(freq[num] === 2){
+
+               duplicates.push(num);
+           }
+           
+        }
+        else {
+            freq[num] = 1;
+        }
+    }
+    return duplicates;
+}
+
+const freqDuplicate = [1, 5, 2, 5, 3, 1, 5, 8];
+
+
+console.log("Duplicates num are :", getDuplicates(freqDuplicate))
+
+
+function firstUniqueChar(str){
+    let freq = {};
+    for(let i = 0; i < str.length; i++){
+        let ch = str[i];
+        if(freq[ch]){
+            freq[ch] = freq[ch] + 1; 
+        }
+        else {
+            freq[ch] = 1
+        }
+    }
+    for(let i = 0; i < str.length; i++){
+        if(freq[str[i]] === 1){
+            return str[i]
+        }
+    }
+    return null;
+}
+
+
+const nullFreq = "aabbcdde";
+const nullFreq2 = "aabb";
+
+console.log(firstUniqueChar(nullFreq))
+console.log(firstUniqueChar(nullFreq2))
