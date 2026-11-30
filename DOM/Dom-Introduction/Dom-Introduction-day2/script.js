@@ -1,5 +1,7 @@
 var h1 = document.querySelector('h1');
 var btn = document.querySelector('button');
+let decBtn = document.querySelector('#dec');
+let incBtn = document.querySelector('#inc');
 
 
 // btn = addEventListener('click', function(){
@@ -13,14 +15,14 @@ var btn = document.querySelector('button');
 
 
 // - selection
-     // - querySelector
-     // - getElementById
-     // - querySelectorAll
+//      - querySelector
+//      - getElementById
+//      - querySelectorAll
 
 
 // - Changing HTML
-     //- textContent
-     // - innerHTML
+//      - textContent
+//      - innerHTML
 
 
 // - Changing CSS
@@ -39,15 +41,13 @@ var btn = document.querySelector('button');
 
 
 let a = 0;
-let b = 0;
 
 
-btn = addEventListener('click', function(){
+incBtn.addEventListener('click', function(){
     a++;
-    h1.innerHTML = a
+    h1.innerHTML = a;
 })
-btn = addEventListener('click', function(){
-    b--;
-    h1.innerHTML = b
+decBtn.addEventListener('click', function(){
+    a--;
+    h1.innerHTML = a;
 })
-
