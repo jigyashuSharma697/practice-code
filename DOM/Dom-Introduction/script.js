@@ -24,12 +24,11 @@
 //   h1.innerHTML = "Good Night Ashu!"
 // });
 
-
-
-var h1 = document.querySelector('h1');
-var btn = document.querySelector('button');
-
+var h1 = document.querySelector("h1");
+var btn = document.querySelector("button");
 
 btn.addEventListener('click', function(){
-    console.log("Hello!")
+    h1.innerHTML = "I am a Full-Stack Developer"
+    h1.style.backgroundColor = 'gold';
+    console.log("Hello Everyone");
 })
