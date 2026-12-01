@@ -10,23 +10,11 @@
 // ---> setTimeout
 // ---> Future projects
 
+var h = document.querySelectorAll("h1");
 
-var h1 = document.querySelector('#bulb');
-
-
-var btn = document.querySelector('button');
-
-let count = 0;
-
-btn.addEventListener('click', function(){
-    if(count%2==0){
-        btn.innerText = "Bulb is ON";
-        h1.style.backgroundColor = "yellow";
-    }
-    else{
-        btn.innerText = "Bulb is OFF";
-        h1.style.backgroundColor = "gray";
-    }
-    count++;
-})
-
+h.forEach(function (element) {
+    element.addEventListener("click", function () {
+        element.style.color = "red";
+        element.innerHTML = "I am Vengences";
+    });
+});
