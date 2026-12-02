@@ -1,0 +1,39 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Helvetica Neue", sans-serif;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 20px;
+}
+
+#box {
+  height: 200px;
+  width: 200px;
+  background-color: red;
+  border: 5px solid white;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 10px;
+  border: 2px solid white;
+  background-color: cyan;
+  font-weight: 600;
+}
+
+button:active {
+  scale: 0.95;
+  background-color: cadetblue;
+}/*# sourceMappingURL=style.css.map */
