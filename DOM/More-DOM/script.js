@@ -23,30 +23,33 @@
 //     h1.style.backgroundColor = 'cyan'
 // })
 
-
 var btn = document.querySelector('button')
-var main = document.querySelector('main')
+var main = document.querySelector('main');
+
+var arr = [
+  "Code likh kar aur GitHub par push karke seekhta hai",
+  "Self-reliant mindset ke saath khud skills build karta hai",
+  "Der raat tak focus karke bugs solve karne ka stamina hai",
+  "Coding aur creative AI storytelling dono mein strong hai",
+  "Padhai ke saath farming aur ghar ke kaam bhi sambhalta hai",
+  "Bina sugarcoating ke seedha aur practical decision leta hai",
+  "Global tech roles aur cybersecurity ka long-term vision rakhta hai"
+];
 
 btn.addEventListener('click', function(){
-    var div = document.createElement('div')
 
-    var x = Math.random()*100;
-    var y = Math.random()*100;
-    var c1 = Math.floor(Math.random()*255);
-    var c2 = Math.floor(Math.random()*255);
-    var c3 = Math.floor(Math.random()*255);
-    var r = Math.random()*360;
+    var h = document.createElement('h1');
 
-    div.style.height = '100px'
-    div.style.width = '100px'
-
-    div.style.left = x + '%'
-    div.style.top = y + '%'
-    div.style.rotate = r + 'deg'
-
-    div.style.position = 'absolute'
-
-    div.style.backgroundColor = `rgb(${c1},${c2},${c3})`
-
-    main.appendChild(div);
+    var left = Math.random()*101;
+    var top = Math.random()*101;
+    var r = Math.random()*366;
+    var a = Math.floor(Math.random()*arr.length);
+    
+    h.innerHTML = arr[a];
+    h.style.position = 'absolute'
+    h.style.left = left + '%'
+    h.style.top = top + '%'
+    h.style.rotate = r + 'deg'
+    main.appendChild(h)
+    h.style.fontSize = '1rem'
 })
