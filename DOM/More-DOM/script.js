@@ -46,7 +46,7 @@ btn.addEventListener('click', function(){
     var a = Math.floor(Math.random()*arr.length);
     
     h.innerHTML = arr[a];
-    h.style.position = 'absolute'
+    h.style.position = 'absolute' 
     h.style.left = left + '%'
     h.style.top = top + '%'
     h.style.rotate = r + 'deg'
