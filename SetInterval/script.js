@@ -20,3 +20,7 @@ btn.addEventListener('click', function(){
         btn.style.opacity = 0.5
     },num*100)
 })
+
+
+
+// https://www.youtube.com/watch?v=_rmSp20X4wo

@@ -1,0 +1,51 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Helvetica Neue", sans-serif;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+}
+
+main {
+  height: 100vh;
+  width: 100%;
+  background: black;
+  padding: 20px;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 20px;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+main .card {
+  width: 280px;
+  background-color: white;
+  text-align: center;
+  padding: 30px;
+  border-radius: 10px;
+}
+main .card img {
+  height: 150px;
+  width: 150px;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+main .card h3 {
+  font-size: 2rem;
+  white-space: nowrap;
+}
+main .card h4 {
+  font-size: 1.2rem;
+  margin-top: 10px;
+  color: rgb(255, 128, 0);
+  margin-bottom: 10px;
+}
+main .card p {
+  font-size: 1rem;
+}/*# sourceMappingURL=style.css.map */
